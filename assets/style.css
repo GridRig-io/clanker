@@ -481,3 +481,5 @@ header .ki-btn--sm{min-height:34px}
 @media (max-width:640px){.related,.side{grid-template-columns:1fr}.pnav{grid-template-columns:1fr}.pnav a+a{border-left:0;border-top:1px solid var(--line);padding-left:0;text-align:left}}
 @media (max-width:560px){header .hd-r .ki-btn{display:none}.logo .d{font-size:18px}}
 .ki-btn{white-space:nowrap}
+
+.logo span,.big,.ldword,.sheet .big{font-weight:900}
