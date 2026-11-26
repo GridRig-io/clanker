@@ -79,6 +79,17 @@ window.PROJECTS = [
     media: []
   },
   {
+    slug: 'pharmsync', title: 'PharmSync', kind: 'App', status: 'Live demo', year: '2026', featured: true,
+    line: 'Inventory for pharmacies: every medication, every prescription and how each one was dispensed, in one place.',
+    about: [
+      'PharmSync helps a pharmacy keep proper records of all its medications and prescriptions, and of how each medication is dispensed.',
+      'It is live as a demo so interested pharmacies can try it. A pharmacy that wants to use it gets its own personal domain.'
+    ],
+    role: 'Product design and build', tags: ['Inventory', 'Prescriptions', 'Dispensing', 'Demo'],
+    live: 'https://pharmsync-ten.vercel.app/', cover: '', tone: ['#052e2b', '#0f7a6b', '#7EE8C8'], ini: 'PS',
+    media: []
+  },
+  {
     slug: 'luxe-with-mj', title: 'Luxe with MJ', kind: 'Website', status: 'Live', year: '2026', featured: true,
     line: 'Human hair wigs, ordered on WhatsApp. A dark-gold storefront for a beauty brand.',
     about: [

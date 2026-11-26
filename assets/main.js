@@ -23,7 +23,7 @@ const tile=p=>{
     Growth:'<div class="bars"><i style="--h:18%"></i><i style="--h:26%"></i><i style="--h:34%"></i><i style="--h:52%"></i><i style="--h:78%"></i></div>',
     Build:'<div class="chk"><i></i><i></i><i></i><i></i></div>'}[p.kind]||'';
   return `<div class="th" style="--c1:${t[0]};--c2:${t[1]};--c3:${t[2]}">${k}<span class="ini d">${esc(p.ini||p.title.slice(0,2))}</span></div>`};
-const stat=s=>`<span class="st${s==='Live'?' live':''}">${esc(s)}</span>`;
+const stat=s=>`<span class="st${/^Live/.test(s)?' live':''}">${esc(s)}</span>`;
 const likeBtn=p=>`<button class="ki-like" type="button" aria-pressed="${liked.includes(p.slug)}" aria-label="Shortlist ${esc(p.title)}" data-slug="${esc(p.slug)}">${HEART}</button>`;
 const card=(p,i,n)=>{const u='project.html?p='+encodeURIComponent(p.slug);
   return `<article class="card" data-kind="${esc(p.kind)}" data-slug="${esc(p.slug)}">
